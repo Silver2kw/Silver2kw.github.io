@@ -1,0 +1,466 @@
+{
+  "name": "Kaiwen Zhu",
+  "nameZh": "朱凯雯",
+  "affiliation": "Beijing University of Posts and Telecommunications",
+  "affiliationZh": "北京邮电大学",
+  "department": "School of Artificial Intelligence",
+  "departmentZh": "人工智能学院",
+  "email": "zhukaiwen@bupt.edu.cn",
+  "github": "https://github.com/Silver2kw",
+  "scholar": "",
+  "portrait": "assets/portrait.jpg",
+  "publications": [
+    {
+      "id": "P6",
+      "title": "HCG-VIT: A Hierarchical Cooperative Game Approach for Interpreting Remote Sensing Vision Transformers",
+      "venue": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+      "date": "2026.08",
+      "rank": 1,
+      "type": "conference",
+      "url": "https://doi.org/10.1109/IGARSS60577.2026.11730450",
+      "status": "",
+      "statusZh": "",
+      "metricsEn": "EI indexed · CAAI Class B Conference",
+      "metricsZh": "EI检索 · CAAI-B类会议",
+      "authors": [
+        "Kaiwen Zhu",
+        "Song Qiu",
+        "Keyi Shi",
+        "Sixu Liu",
+        "Yanan You",
+        "Yuanyuan Qiao"
+      ],
+      "titleEn": "HCG-VIT: A Hierarchical Cooperative Game Approach for Interpreting Remote Sensing Vision Transformers",
+      "titleZh": "HCG-VIT: A Hierarchical Cooperative Game Approach for Interpreting Remote Sensing Vision Transformers",
+      "venueEn": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+      "venueZh": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+      "thumbnail": "assets/p6.jpg"
+    },
+    {
+      "id": "P5",
+      "title": "IPM-Net: An Interpretable Partial-level Matching Network for Few-shot Fine-grained Classification in Optical Remote Sensing Images",
+      "venue": "IEEE Transactions on Geoscience and Remote Sensing (TGRS)",
+      "date": "2026.04",
+      "rank": 1,
+      "type": "journal",
+      "url": "https://doi.org/10.1109/TGRS.2026.3681024",
+      "status": "",
+      "statusZh": "",
+      "metricsEn": "SCI · JCR Q1 (2025) · IF 9.4 · CAS Zone 1",
+      "metricsZh": "SCI · JCR Q1（2025） · IF 9.4 · 中科院1区",
+      "authors": [
+        "Kaiwen Zhu",
+        "Song Qiu",
+        "Jingyi Cao",
+        "Yanan You",
+        "Yuanyuan Qiao"
+      ],
+      "titleEn": "IPM-Net: An Interpretable Partial-level Matching Network for Few-shot Fine-grained Classification in Optical Remote Sensing Images",
+      "titleZh": "IPM-Net: An Interpretable Partial-level Matching Network for Few-shot Fine-grained Classification in Optical Remote Sensing Images",
+      "venueEn": "IEEE Transactions on Geoscience and Remote Sensing (TGRS)",
+      "venueZh": "IEEE Transactions on Geoscience and Remote Sensing (TGRS)",
+      "thumbnail": "assets/p5.jpg",
+      "code": "https://github.com/Silver2kw/IPM-Net"
+    },
+    {
+      "id": "P4",
+      "title": "Trustworthy Target Recognition in Space-Based Remote Sensing: Concepts, Challenges, and a Unified Framework",
+      "venue": "IEEE Geoscience and Remote Sensing Magazine",
+      "date": "2025.12",
+      "rank": 4,
+      "type": "journal",
+      "url": "https://doi.org/10.1109/MGRS.2025.3640173",
+      "status": "",
+      "statusZh": "",
+      "metricsEn": "SCI · JCR Q1 (2025) · IF 16.4 · CAS Zone 1",
+      "metricsZh": "SCI · JCR Q1（2025） · IF 16.4 · 中科院1区",
+      "authors": [
+        "Sixu Liu",
+        "Yanan You",
+        "Jing Tian",
+        "Kaiwen Zhu",
+        "Qianwen Rui",
+        "Gang Meng",
+        "Jie Yang"
+      ],
+      "titleEn": "Trustworthy Target Recognition in Space-Based Remote Sensing: Concepts, Challenges, and a Unified Framework",
+      "titleZh": "Trustworthy Target Recognition in Space-Based Remote Sensing: Concepts, Challenges, and a Unified Framework",
+      "venueEn": "IEEE Geoscience and Remote Sensing Magazine",
+      "venueZh": "IEEE Geoscience and Remote Sensing Magazine",
+      "thumbnail": "assets/p4.jpg"
+    },
+    {
+      "id": "P3",
+      "title": "A Visual Large Model for SAR-to-Optical Translation based on Cross-modal Feature Extraction and Decoupling",
+      "venue": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+      "date": "2025.07",
+      "rank": 1,
+      "type": "conference",
+      "url": "https://doi.org/10.1109/IGARSS55030.2025.11243119",
+      "status": "",
+      "statusZh": "",
+      "metricsEn": "EI indexed · CAAI Class B Conference",
+      "metricsZh": "EI检索 · CAAI-B类会议",
+      "authors": [
+        "Kaiwen Zhu",
+        "Song Qiu",
+        "Yanan You",
+        "Qiang Wang",
+        "Yuanyuan Qiao"
+      ],
+      "titleEn": "A Visual Large Model for SAR-to-Optical Translation based on Cross-modal Feature Extraction and Decoupling",
+      "titleZh": "A Visual Large Model for SAR-to-Optical Translation based on Cross-modal Feature Extraction and Decoupling",
+      "venueEn": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+      "venueZh": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
+      "thumbnail": "assets/p3.jpg"
+    },
+    {
+      "id": "P2",
+      "title": "SGRD: A Ship Group Relationship Description Method Based on Scene Graph Generation with a Global-Local Context Fusion Network",
+      "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS)",
+      "date": "2025.05",
+      "rank": 4,
+      "type": "journal",
+      "url": "https://doi.org/10.1109/JSTARS.2025.3571939",
+      "status": "",
+      "statusZh": "",
+      "metricsEn": "SCI · JCR Q1 (2025) · IF 6.3 · CAS Zone 2",
+      "metricsZh": "SCI · JCR Q1（2025） · IF 6.3 · 中科院2区",
+      "authors": [
+        "Qianwen Rui",
+        "Yanan You",
+        "Jingyi Cao",
+        "Kaiwen Zhu",
+        "Yuanyuan Qiao"
+      ],
+      "titleEn": "SGRD: A Ship Group Relationship Description Method Based on Scene Graph Generation with a Global-Local Context Fusion Network",
+      "titleZh": "SGRD: A Ship Group Relationship Description Method Based on Scene Graph Generation with a Global-Local Context Fusion Network",
+      "venueEn": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS)",
+      "venueZh": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (JSTARS)",
+      "thumbnail": "assets/p2.jpg",
+      "project": "https://github.com/SmallRqw/SG2"
+    },
+    {
+      "id": "P1",
+      "title": "Hybrid-Grid：遥感图像细粒度分类可解释方法",
+      "venue": "遥感学报 / National Remote Sensing Bulletin",
+      "date": "2024.07",
+      "rank": 1,
+      "type": "journal",
+      "url": "https://doi.org/10.11834/jrs.20243252",
+      "status": "",
+      "statusZh": "",
+      "metricsEn": "EI indexed · Chinese Core Journal (PKU)",
+      "metricsZh": "EI检索 · 北大核心",
+      "authors": [
+        "Kaiwen Zhu",
+        "Yanan You",
+        "Jingyi Cao",
+        "Gang Meng",
+        "Yuanyuan Qiao",
+        "Jie Yang"
+      ],
+      "titleEn": "Hybrid-Grid: An Explainable Method for Fine-Grained Classification of Remote Sensing Images",
+      "titleZh": "Hybrid-Grid：遥感图像细粒度分类可解释方法",
+      "venueEn": "National Remote Sensing Bulletin",
+      "venueZh": "遥感学报",
+      "thumbnail": "assets/p1.jpg"
+    }
+  ],
+  "underReview": [
+    {
+      "title": "HCG-TRust: A Hierarchical Cooperative Game-Based Framework for Trustworthy Remote Sensing Target Recognition",
+      "venue": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "date": "2026",
+      "rank": 1,
+      "id": "P7",
+      "type": "journal",
+      "underReview": true,
+      "authors": [
+        "Kaiwen Zhu",
+        "Keyi Shi",
+        "Jingyi Liang",
+        "Pengzhou Chen",
+        "Yanan You",
+        "Yuanyuan Qiao"
+      ],
+      "metricsEn": "Target journal: SCI · JCR Q1 (2022) · IF 12.9 · CAS Zone 1",
+      "metricsZh": "投稿期刊：SCI · JCR Q1（2022） · IF 12.9 · 中科院1区",
+      "titleEn": "HCG-TRust: A Hierarchical Cooperative Game-Based Framework for Trustworthy Remote Sensing Target Recognition",
+      "titleZh": "HCG-TRust: A Hierarchical Cooperative Game-Based Framework for Trustworthy Remote Sensing Target Recognition",
+      "venueEn": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "venueZh": "ISPRS Journal of Photogrammetry and Remote Sensing",
+      "thumbnail": "assets/p7.jpg"
+    },
+    {
+      "title": "RES-Bot: A Multimodal Large Language Model for Multitask Remote Sensing Image Understanding",
+      "venue": "IEEE JSTARS",
+      "date": "",
+      "rank": 3,
+      "id": "P8",
+      "type": "journal",
+      "underReview": false,
+      "authors": [
+        "Pengzhou Chen",
+        "Yanan You",
+        "Kaiwen Zhu",
+        "Guangying Zhang"
+      ],
+      "metricsEn": "SCI · JCR Q1 (2025) · IF 6.3 · CAS Zone 2",
+      "metricsZh": "SCI · JCR Q1（2025） · IF 6.3 · 中科院2区",
+      "titleEn": "RES-Bot: A Multimodal Large Language Model for Multitask Remote Sensing Image Understanding",
+      "titleZh": "RES-Bot: A Multimodal Large Language Model for Multitask Remote Sensing Image Understanding",
+      "venueEn": "IEEE JSTARS",
+      "venueZh": "IEEE JSTARS",
+      "thumbnail": "",
+      "accepted": true
+    },
+    {
+      "title": "DriftS2O: Local Token Drifting for One-Step High-Resolution SAR-to-Optical Translation",
+      "venue": "IGARSS 2027",
+      "date": "2027",
+      "rank": 1,
+      "id": "P9",
+      "type": "conference",
+      "underReview": true,
+      "authors": [
+        "Kaiwen Zhu",
+        "Keyi Shi",
+        "Pengzhou Chen",
+        "Yixuan Ning",
+        "Yanan You",
+        "Yuanyuan Qiao"
+      ],
+      "titleEn": "DriftS2O: Local Token Drifting for One-Step High-Resolution SAR-to-Optical Translation",
+      "titleZh": "DriftS2O: Local Token Drifting for One-Step High-Resolution SAR-to-Optical Translation",
+      "venueEn": "IGARSS 2027",
+      "venueZh": "IGARSS 2027",
+      "thumbnail": "assets/p9.jpg"
+    }
+  ],
+  "awards": [
+    {
+      "date": "2024.11",
+      "zh": "第六届全球校园人工智能算法精英大赛（新工科赛道）",
+      "en": "6th Global Campus Artificial Intelligence Algorithm Elite Competition (New Engineering Track)",
+      "prizeZh": "北京市三等奖",
+      "prizeEn": "Beijing Third Prize",
+      "roleZh": "项目负责人",
+      "roleEn": "Project leader"
+    },
+    {
+      "date": "2024.10",
+      "zh": "“华为杯”第六届中国研究生人工智能创新大赛",
+      "en": "6th China Postgraduate Artificial Intelligence Innovation Competition (Huawei Cup)",
+      "prizeZh": "国家级三等奖",
+      "prizeEn": "National Third Prize",
+      "roleZh": "项目负责人",
+      "roleEn": "Project leader",
+      "project": "通感火眼——基于数字孪生的火眼监控者",
+      "projectEn": "Tonggan Huoyan: Digital-Twin-Based Monitoring"
+    },
+    {
+      "date": "2024.10",
+      "zh": "中国国际大学生创新大赛（产业赛道·产教协同创新组）",
+      "en": "China International College Students’ Innovation Competition (Industry Track)",
+      "prizeZh": "北京市二等奖",
+      "prizeEn": "Beijing Second Prize",
+      "roleZh": "项目成员",
+      "roleEn": "Project member"
+    },
+    {
+      "date": "2024.01",
+      "zh": "第一届全国人工智能应用场景创新挑战赛全国总决赛",
+      "en": "1st National AI Application Scenario Innovation Challenge — National Finals",
+      "prizeZh": "国家级三等奖",
+      "prizeEn": "National Third Prize",
+      "roleZh": "项目负责人",
+      "roleEn": "Project leader",
+      "project": "智感天图——空天地一体化遥感数据智能解译方案",
+      "projectEn": "Zhigan Tiantu: Integrated Space–Air–Ground Remote Sensing Interpretation"
+    },
+    {
+      "date": "2023.10",
+      "zh": "第九届“互联网+”大学生创新创业大赛（高教主赛道）· 项目一",
+      "en": "9th China “Internet+” Innovation and Entrepreneurship Competition · Project 1",
+      "prizeZh": "北京市二等奖",
+      "prizeEn": "Beijing Second Prize",
+      "roleZh": "项目成员",
+      "roleEn": "Project member"
+    },
+    {
+      "date": "2023.10",
+      "zh": "第九届“互联网+”大学生创新创业大赛（高教主赛道）· 项目二",
+      "en": "9th China “Internet+” Innovation and Entrepreneurship Competition · Project 2",
+      "prizeZh": "北京市二等奖",
+      "prizeEn": "Beijing Second Prize",
+      "roleZh": "项目成员",
+      "roleEn": "Project member"
+    },
+    {
+      "date": "—",
+      "zh": "北京邮电大学第九届研究生创新创业成果展",
+      "en": "9th BUPT Postgraduate Innovation and Entrepreneurship Exhibition",
+      "prizeZh": "三等奖",
+      "prizeEn": "Third Prize",
+      "roleZh": "项目负责人",
+      "roleEn": "Project leader"
+    }
+  ],
+  "news": [
+    {
+      "date": "Recent",
+      "kind": "publication",
+      "paperId": "P8"
+    },
+    {
+      "date": "2026.08",
+      "en": "HCG-ViT published in IGARSS 2026.",
+      "zh": "HCG-ViT 发表于 IGARSS 2026。",
+      "paperId": "P6",
+      "kind": "publication"
+    },
+    {
+      "date": "2026.05",
+      "en": "Awarded BUPT Excellent Ph.D. Students Foundation (CX20260037), with two years of funding.",
+      "zh": "获 BUPT Excellent Ph.D. Students Foundation（CX20260037），资助期两年。"
+    },
+    {
+      "date": "2026.04",
+      "en": "IPM-Net published in IEEE Transactions on Geoscience and Remote Sensing (TGRS).",
+      "zh": "IPM-Net 发表于 IEEE Transactions on Geoscience and Remote Sensing（TGRS）。",
+      "paperId": "P5",
+      "kind": "publication"
+    },
+    {
+      "date": "2026",
+      "en": "Doctoral Second-Class Scholarship.",
+      "zh": "获博士生二等奖学金。"
+    },
+    {
+      "date": "2025.07",
+      "en": "The SAR-to-optical translation paper published in IGARSS 2025.",
+      "zh": "SAR 到光学图像转换论文发表于 IGARSS 2025。",
+      "paperId": "P3",
+      "kind": "publication"
+    },
+    {
+      "date": "2025.05",
+      "en": "SGRD published in IEEE JSTARS.",
+      "zh": "SGRD 发表于 IEEE JSTARS。",
+      "paperId": "P2",
+      "kind": "publication"
+    },
+    {
+      "date": "2025",
+      "en": "Doctoral Second-Class Scholarship.",
+      "zh": "获博士生二等奖学金。"
+    },
+    {
+      "date": "2024.11",
+      "en": "Beijing Third Prize in 6th Global Campus Artificial Intelligence Algorithm Elite Competition (New Engineering Track) (Project leader).",
+      "zh": "第六届全球校园人工智能算法精英大赛（新工科赛道）获北京市三等奖（项目负责人）。"
+    },
+    {
+      "date": "2024.10",
+      "en": "National Third Prize in 6th China Postgraduate Artificial Intelligence Innovation Competition (Huawei Cup) (Project leader).",
+      "zh": "“华为杯”第六届中国研究生人工智能创新大赛获国家级三等奖（项目负责人）。"
+    },
+    {
+      "date": "2024.10",
+      "en": "Beijing Second Prize in China International College Students’ Innovation Competition (Industry Track) (Project member).",
+      "zh": "中国国际大学生创新大赛（产业赛道·产教协同创新组）获北京市二等奖（项目成员）。"
+    },
+    {
+      "date": "2024.08",
+      "en": "The fine-grained classification patent based on essential causal reasoning was granted.",
+      "zh": "基于本质因果推理的细粒度分类方法及系统专利获授权。"
+    },
+    {
+      "date": "2024.07",
+      "en": "Hybrid-Grid published in National Remote Sensing Bulletin.",
+      "zh": "Hybrid-Grid 发表于《遥感学报》。",
+      "paperId": "P1"
+    },
+    {
+      "date": "2024.01",
+      "en": "National Third Prize in 1st National AI Application Scenario Innovation Challenge — National Finals (Project leader).",
+      "zh": "第一届全国人工智能应用场景创新挑战赛全国总决赛获国家级三等奖（项目负责人）。"
+    },
+    {
+      "date": "2024",
+      "en": "Graduate First-Class Scholarship.",
+      "zh": "获研究生一等奖学金。"
+    },
+    {
+      "date": "2023.10",
+      "en": "Beijing Second Prize in 9th China “Internet+” Innovation and Entrepreneurship Competition · Project 1 (Project member).",
+      "zh": "第九届“互联网+”大学生创新创业大赛（高教主赛道）· 项目一获北京市二等奖（项目成员）。"
+    },
+    {
+      "date": "2023.10",
+      "en": "Beijing Second Prize in 9th China “Internet+” Innovation and Entrepreneurship Competition · Project 2 (Project member).",
+      "zh": "第九届“互联网+”大学生创新创业大赛（高教主赛道）· 项目二获北京市二等奖（项目成员）。"
+    },
+    {
+      "date": "2023",
+      "en": "National Scholarship (Undergraduate).",
+      "zh": "获本科生国家奖学金。"
+    },
+    {
+      "date": "2022",
+      "en": "Undergraduate Third-Class Scholarship.",
+      "zh": "获本科生三等奖学金。"
+    },
+    {
+      "date": "2021",
+      "en": "Undergraduate Third-Class Scholarship.",
+      "zh": "获本科生三等奖学金。"
+    },
+    {
+      "date": "2020",
+      "en": "Undergraduate Second-Class Scholarship.",
+      "zh": "获本科生二等奖学金。"
+    }
+  ],
+  "patents": [
+    {
+      "index": 2,
+      "titleEn": "A Fine-Tuning Training Method for a Spaceborne SAR Image Opticalization Generator, an Opticalization Method, and Equipment",
+      "titleZh": "一种天基合成孔径雷达影像光学化生成器的微调训练方法、光学化方法及设备",
+      "authors": [
+        "Kaiwen Zhu",
+        "Keyi Shi",
+        "Yanan You",
+        "Yuanyuan Qiao"
+      ],
+      "authorsZh": [
+        "朱凯雯",
+        "时珂熠",
+        "尤亚楠",
+        "乔媛媛"
+      ],
+      "statusEn": "Submitted",
+      "statusZh": "已提交"
+    },
+    {
+      "index": 1,
+      "titleEn": "A Method and System for Fine-Grained Classification Based on Essential Causal Reasoning",
+      "titleZh": "一种基于本质因果推理的细粒度分类方法及系统",
+      "authors": [
+        "Yanan You",
+        "Kaiwen Zhu",
+        "Yonghao Yi",
+        "Wenli Zhou"
+      ],
+      "authorsZh": [
+        "尤亚楠",
+        "朱凯雯",
+        "易永皓",
+        "周文莉"
+      ],
+      "statusEn": "Granted August 2024 · Application No. 202311499603.6",
+      "statusZh": "2024 年 8 月授权 · 申请号 202311499603.6"
+    }
+  ]
+}
