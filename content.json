@@ -32,9 +32,9 @@
       ],
       "accepted": true,
       "underReview": false,
-      "thumbnail": "",
-      "metricsEn": "CCF Class A · Accepted; proceedings not yet published · EI indexing not yet verified",
-      "metricsZh": "CCF-A类会议 · 已录用，待出版 · EI检索尚待核实",
+      "thumbnail": "assets/p10.jpg",
+      "metricsEn": "CCF Class A · EI Compendex (conference proceedings)",
+      "metricsZh": "CCF-A类会议 · EI Compendex（会议论文集）",
       "authorNoteEn": "* Equal contribution: all three authors are co-first authors.",
       "authorNoteZh": "* 三位作者贡献相同，均为共同第一作者。"
     },
@@ -223,7 +223,7 @@
     {
       "title": "RES-Bot: A Multimodal Large Language Model for Multitask Remote Sensing Image Understanding",
       "venue": "IEEE JSTARS",
-      "date": "",
+      "date": "2026.11",
       "rank": 3,
       "id": "P8",
       "type": "journal",
@@ -337,17 +337,12 @@
   ],
   "news": [
     {
-      "date": "Recent",
+      "date": "2026.12",
       "kind": "publication",
       "paperId": "P10"
     },
     {
-      "date": "Recent",
-      "en": "New patent submitted: Explanation-Feedback Part Reorganization for Remote Sensing Target Recognition.",
-      "zh": "新增已提交专利：解释反馈部件重组遥感目标识别。"
-    },
-    {
-      "date": "Recent",
+      "date": "2026.11",
       "kind": "publication",
       "paperId": "P8"
     },
