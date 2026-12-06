@@ -11,6 +11,34 @@
   "portrait": "assets/portrait.jpg",
   "publications": [
     {
+      "id": "P10",
+      "title": "Scale Entrenches the Floor: Learning Dynamics, Not Expressivity, Blocks One-Step Discrete Generation",
+      "titleEn": "Scale Entrenches the Floor: Learning Dynamics, Not Expressivity, Blocks One-Step Discrete Generation",
+      "titleZh": "Scale Entrenches the Floor: Learning Dynamics, Not Expressivity, Blocks One-Step Discrete Generation",
+      "venue": "AAAI Conference on Artificial Intelligence (AAAI 2027)",
+      "venueEn": "AAAI Conference on Artificial Intelligence (AAAI 2027)",
+      "venueZh": "AAAI Conference on Artificial Intelligence（AAAI 2027）",
+      "date": "2027",
+      "type": "conference",
+      "authors": [
+        "Zhengyu Shao",
+        "Xiaolou Li",
+        "Kaiwen Zhu"
+      ],
+      "equalContributionAuthors": [
+        "Zhengyu Shao",
+        "Xiaolou Li",
+        "Kaiwen Zhu"
+      ],
+      "accepted": true,
+      "underReview": false,
+      "thumbnail": "",
+      "metricsEn": "CCF Class A · Accepted; proceedings not yet published · EI indexing not yet verified",
+      "metricsZh": "CCF-A类会议 · 已录用，待出版 · EI检索尚待核实",
+      "authorNoteEn": "* Equal contribution: all three authors are co-first authors.",
+      "authorNoteZh": "* 三位作者贡献相同，均为共同第一作者。"
+    },
+    {
       "id": "P6",
       "title": "HCG-VIT: A Hierarchical Cooperative Game Approach for Interpreting Remote Sensing Vision Transformers",
       "venue": "IEEE International Geoscience and Remote Sensing Symposium (IGARSS)",
@@ -311,6 +339,16 @@
     {
       "date": "Recent",
       "kind": "publication",
+      "paperId": "P10"
+    },
+    {
+      "date": "Recent",
+      "en": "New patent submitted: Explanation-Feedback Part Reorganization for Remote Sensing Target Recognition.",
+      "zh": "新增已提交专利：解释反馈部件重组遥感目标识别。"
+    },
+    {
+      "date": "Recent",
+      "kind": "publication",
       "paperId": "P8"
     },
     {
@@ -424,6 +462,25 @@
     }
   ],
   "patents": [
+    {
+      "index": 3,
+      "titleZh": "解释反馈部件重组遥感目标识别",
+      "titleEn": "Remote Sensing Target Recognition via Explanation-Feedback Part Reorganization",
+      "authors": [
+        "Kaiwen Zhu",
+        "Keyi Shi",
+        "Yanan You",
+        "Yuanyuan Qiao"
+      ],
+      "authorsZh": [
+        "朱凯雯",
+        "时珂熠",
+        "尤亚楠",
+        "乔媛媛"
+      ],
+      "statusEn": "Submitted",
+      "statusZh": "已提交"
+    },
     {
       "index": 2,
       "titleEn": "A Fine-Tuning Training Method for a Spaceborne SAR Image Opticalization Generator, an Opticalization Method, and Equipment",

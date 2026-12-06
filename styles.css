@@ -27,3 +27,5 @@ ul{list-style-type:disc}.news-list li{margin:6px 0}.news-date{color:#935e73}.new
 :root{--ink:#292527;--accent:#67434f;--link:#594658;--rule:#d8ccd1;--muted:#64575e}
 body{color:var(--ink)}.bio h1{color:#34282e;font-size:25px;font-weight:700;letter-spacing:.005em}h2{color:var(--accent);font-weight:700}.bio .affiliation a{color:#594350}.news-date{color:#80455d}.paper h3{font-weight:600;color:#2f242a}.paper-index{color:#755164}.paper .metrics{color:#63394b;font-weight:700}.paper .author strong,.inventors strong{color:#34242d;font-weight:700}.subheading{color:#4c3641;font-weight:600}.award-list strong{color:#63394b;font-weight:600}.review-label{color:#80455d}.accepted-label{color:#3e604b;font-weight:600}.metrics-note,footer{color:var(--muted)}
 @media(max-width:680px){.bio h1{font-size:20px}}@media(max-width:400px){.bio h1{font-size:19px}}
+
+.paper .equal-contribution{color:#63394b;font-size:15px;line-height:1.4}sup{font-size:.75em}
